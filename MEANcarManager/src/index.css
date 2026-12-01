@@ -1,0 +1,7 @@
+.status-online {
+    color: rgb(0, 62, 0);
+}
+
+.status-offline {
+    color: rgb(109, 0, 0);
+}

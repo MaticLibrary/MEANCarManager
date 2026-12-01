@@ -1,0 +1,7 @@
+STACK:
+- REACT + TS
+- Node.js + Express + TS
+- MongoDB + Mongoose
+- REST API
+- CSS
+- Reacharts
