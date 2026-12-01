@@ -1,6 +1,9 @@
 function Header() {
     return (
-        <h1>Witaj w CarManager!</h1>
+        <header className="topbar">
+            <h1>CarManager</h1>
+            <span>Panel zarządzania samochodem</span>
+        </header>
     );
 }
 
